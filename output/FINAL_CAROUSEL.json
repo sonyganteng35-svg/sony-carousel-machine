@@ -1,47 +1,47 @@
 {
-  "title": "3 Kesalahan Video Produk HP yang Bikin Orang Tidak Jadi Beli",
+  "title": "3 Kesalahan Video Produk HP yang Bikin Sepi Pembeli",
   "slides": [
     {
       "slide": 1,
-      "headline": "HP Mahal Tetap Bikin Video Produk Kelihatan Murah?",
-      "body": "Masalahnya bukan di kualitas kamera HP kamu, tapi 3 kesalahan dasar ini yang sering bikin calon pembeli langsung scroll lewat.",
-      "image_prompt": "Dark cinematic studio environment showing a high-end smartphone on a mini tripod filming a luxury product, high contrast, warm lighting accent, professional aesthetic, 8k resolution",
-      "layout": "Hook layout with bold centered headline and dark high-contrast visual background"
+      "headline": "Video Produk HP Kamu Kelihatan 'Murah'?",
+      "body": "Masalahnya bukan di kameranya. Banyak UMKM bikin 3 kesalahan ini yang bikin calon pembeli langsung scroll away. Geser untuk cek!",
+      "image_prompt": "A modern split-screen concept visual: Left side shows a dark, blurry smartphone video recording of a product; Right side shows a bright, aesthetic, cinematic product shot with vibrant lighting. Dark background with glowing orange brand accents.",
+      "layout": "Split-screen comparison layout with bold centered hook headline and clear directional swipe visual."
     },
     {
       "slide": 2,
-      "headline": "Kesalahan 1: Lighting Asal-Asalan",
-      "body": "Mengandalkan lampu kamar bikin produk kusam dan penuh bayangan mengganggu. Gunakan cahaya alami dekat jendela atau softbox mini di samping produk.",
-      "image_prompt": "Split visual comparison, left side harsh yellow indoor lighting on a product with messy shadows, right side soft diffused window light making the product look glossy and vibrant, clean minimalism",
-      "layout": "Split-screen comparison layout, bad lighting vs good lighting"
+      "headline": "1. Lighting Asal-Asalan & Shadow Keras",
+      "body": "Mengandalkan lampu kamar bikin warna produk kusam dan penuh noise. Solusi: Gunakan cahaya alami dekat jendela (soft light) atau tambahkan lighting dari arah samping 45 derajat.",
+      "image_prompt": "Graphic vector illustration explaining lighting placement for smartphone videography. Showing a window, a product, and a smartphone on a tripod with soft light ray indicators.",
+      "layout": "Headline top, clear educational visual diagram in middle, structured tip box at bottom."
     },
     {
       "slide": 3,
-      "headline": "Kesalahan 2: Cuma Pakai Satu Angle Statis",
-      "body": "Video yang cuma diam bikin penonton cepat bosan. Ambil variasi angle: Eye-level untuk impresi awal, Top-down untuk overview, dan Close-up untuk detail.",
-      "image_prompt": "Grid display showing three distinct camera angles of a sleek product setup: top-down flatlay, eye-level cinematic shot, and extreme close-up on product texture, dark studio vibe",
-      "layout": "3-frame grid layout highlighting different video camera angles"
+      "headline": "2. Cuma Pakai 1 Angle Statis",
+      "body": "Video 15 detik hanya dari satu sudut pandang bikin penonton bosan dalam 2 detik pertama. Variasikan shot: Establishing shot (luas), Medium shot (penggunaan), dan Close-up (detail produk).",
+      "image_prompt": "Grid showing 3 video frame mockups of the same product: 1. Wide view, 2. Hands holding product, 3. Extreme macro close-up of texture.",
+      "layout": "3-card horizontal visual grid display with short explanatory caption tags."
     },
     {
       "slide": 4,
-      "headline": "Kesalahan 3: Tanpa Visual Hook di 3 Detik Pertama",
-      "body": "Jangan mulai dengan video kosong atau terlalu lambat. Tunjukkan aksi penggunaan produk atau gerakan dinamis di detik pertama agar penonton bertahan.",
-      "image_prompt": "Dynamic motion blur effect shot of a hand unboxing a product with glowing neon countdown timer overlay showing 00:03, energetic tech style",
-      "layout": "Single focal point graphic layout with highlighted text callout box"
+      "headline": "3. Editing & Pacing Terlalu Lambat",
+      "body": "Transisi kaku tanpa ritme bikin video terasa membosankan. Video produk butuh cut cepat setiap 1,5–2 detik agar perhatian penonton terkunci dari awal sampai akhir.",
+      "image_prompt": "Smartphone screen mockup displaying a CapCut video editing timeline with fast cuts, audio waveforms, and dynamic visual markers.",
+      "layout": "UI device mockup center layout with prominent callout text bubbles."
     },
     {
       "slide": 5,
       "headline": "Solusi: Pakai Formula 4-Shot Sederhana",
-      "body": "1. Establishing Shot (Suasana)\n2. Medium Shot (Bentuk Produk)\n3. Detail Shot (Tekstur/Bahan)\n4. Action Shot (Penggunaan)\nVideo HP kamu otomatis berasa iklan TV!",
-      "image_prompt": "A clean 4-step storyboard visual flow numbered 1 to 4 showing progressive video shot types for product showcase, sleek UI line art frame elements",
-      "layout": "4-step framework layout with sequential numbering"
+      "body": "Shot 1: Hook visual menarik (0-2s)\nShot 2: Problem / Tampilan utama (2-5s)\nShot 3: Detail bahan / Fitur unggulan (5-8s)\nShot 4: Call to Action / Cara order (8-10s)",
+      "image_prompt": "Clean step-by-step flowchart infographic numbered 1 to 4 with sleek neon icons representing each shot type.",
+      "layout": "Vertical step-by-step checklist card layout with high visual contrast."
     },
     {
       "slide": 6,
-      "headline": "Gak Punya Waktu Edit Biar Hasilnya Mewah?",
-      "body": "Kirim bahan video HP kamu, tim Bos Sony Creative Studio yang akan ubah jadi video jualan berkelas. DM 'EDIT' untuk konsultasi gratis!",
-      "image_prompt": "Professional video editing suite interface glow background with sleek smartphone mockup showing a high-converting video ad, gold and dark blue branding accents",
-      "layout": "Call-to-action conversion layout with big offer button graphic and direct instruction"
+      "headline": "Nggak Punya Waktu Edit Video Sendiri?",
+      "body": "Fokus saja pada jualan, urusan editing serahkan ke Bos Sony Creative Studio. Kami bantu ubah rekaman HP kamu jadi video promosi berkelas iklan profesional. Klik link di bio untuk konsultasi!",
+      "image_prompt": "Sleek agency promotional mockup showing a smartphone displaying a high-converting product ad video, surrounded by Bos Sony Creative Studio branding elements.",
+      "layout": "High-converting Call To Action layout with clear offer details, contact handle, and prominent button visual."
     }
   ]
 }
