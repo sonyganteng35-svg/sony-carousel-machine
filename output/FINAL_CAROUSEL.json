@@ -3,45 +3,45 @@
   "slides": [
     {
       "slide": 1,
-      "headline": "3 Kesalahan Video Produk HP yang Bikin Orang Gak Jadi Beli",
-      "body": "HP sudah mahal tapi video produk masih kelihatan murahan? Masalah utamanya bukan di kamera HP kamu!",
-      "image_prompt": "Split screen showing a dull, blurry product video shot on a smartphone vs a sleek, vibrant, professionally lit product showcase. Dark modern creative studio aesthetic with clean typography.",
-      "layout": "Centered bold title with contrasting high-impact comparison visual background."
+      "headline": "Video Produk HP-mu Kelihatan Murah?",
+      "body": "Masalahnya mungkin bukan di kameranya. Cek 3 kesalahan ini yang sering bikin calon pembeli auto-skip!",
+      "image_prompt": "Split contrast view of a smartphone filming a product: left side dull with harsh shadows, right side cinematic with soft glow lighting, sleek minimalist dark blue background.",
+      "layout": "Bold centered hook title with split-screen visual graphic."
     },
     {
       "slide": 2,
-      "headline": "Kesalahan #1: Lighting Asal-Asalan",
-      "body": "Mengandalkan lampu ruangan minim atau remang-remang bikin gambar penuh noise. Tanpa pencahayaan cukup, sensor HP sebagus apa pun tidak akan maksimal.",
-      "image_prompt": "Graphic illustration of a smartphone filming a product under harsh, uneven room light vs soft directional window light. Clean modern infographic.",
-      "layout": "Top headline, side-by-side comparison diagram, bottom tip callout box."
+      "headline": "1. Lighting Asal-asalan",
+      "body": "Cahaya redup bikin detail produk hilang, sedangkan cahaya langsung bikin bayangan tajam. Produk bagus pun terlihat amatir kalau pencahayaannya mati.",
+      "image_prompt": "Diagram comparing harsh direct sun glare vs softbox light setup on a product photo shoot using a smartphone.",
+      "layout": "Top headline, visual lighting comparison graphic in middle, short advice on bottom."
     },
     {
       "slide": 3,
-      "headline": "Kesalahan #2: Cuma Pakai Satu Angle Monoton",
-      "body": "Merekam 15 detik penuh dari satu arah membuat penonton bosan dalam 3 detik pertama. Kunci video jualan yang konversi tinggi adalah dinamika visual.",
-      "image_prompt": "Video editor timeline graphic showing one continuous long clip vs cut multi-angle clips highlighted in neon accents.",
-      "layout": "Minimalist editorial layout with bold headline and central digital graphic."
+      "headline": "2. Cuma Menggunakan 1 Angle Flat",
+      "body": "Video 15 detik hanya dari satu sudut pandang itu membosankan. Penonton butuh melihat tekstur, detail kecil, dan tampilan nyata dari berbagai sisi.",
+      "image_prompt": "Iconography of 4 dynamic camera movement angles surrounding a 3D product model.",
+      "layout": "Left-aligned problem headline with grid visual showing different camera angles."
     },
     {
       "slide": 4,
-      "headline": "Kesalahan #3: Efek Transisi Berlebihan",
-      "body": "Terlalu banyak transisi dan efek rame justru mengalihkan perhatian dari produk utama. Penonton mau lihat detail produk, bukan atraksi editing.",
-      "image_prompt": "Visual depicting cluttered visual effects cluttering a product shot vs a clean, crisp, minimalist product display shot.",
-      "layout": "Split horizontal view with visual text card focused on clarity."
+      "headline": "3. Audio Bising & Musik Gak Match",
+      "body": "70% impresi pertama ada pada rasa visual dan suara. Audio kresek-kresek atau musik yang tidak sesuai tone brand bikin trust pembeli hancur seketika.",
+      "image_prompt": "Audio waveform graphic transitioning from noisy red wave to clean smooth blue wave next to a smartphone screen.",
+      "layout": "Clean graphic UI showing audio waveform icon with high-contrast text overlay."
     },
     {
       "slide": 5,
-      "headline": "Solusi: Gunakan Pola 4-Shot Sederhana",
-      "body": "1. Establishing Shot (Suasana)\n2. Medium Shot (Wujud Produk)\n3. Close-Up Shot (Detail/Tekstur)\n4. Action Shot (Saat Digunakan)",
-      "image_prompt": "Clean 2x2 grid design displaying 4 distinct camera shot angles of a aesthetic lifestyle product.",
-      "layout": "Numbered 2x2 grid layout with structured clear text steps."
+      "headline": "Gunakan Pola 4-Shot Sederhana Ini",
+      "body": "1. Establishing Shot (Suasana)\n2. Medium Shot (Bentuk Produk)\n3. Close-Up Shot (Detail/Tekstur)\n4. Action Shot (Cara Penggunaan)",
+      "image_prompt": "A clean 4-panel storyboard grid illustrating establishing, medium, detail, and action shots of a product video shoot.",
+      "layout": "4-box step-by-step storyboard layout with numbered text."
     },
     {
       "slide": 6,
-      "headline": "Mau Video Produk HP-mu Disulap Sekelas Iklan Profesional?",
-      "body": "Serahkan urusan editing ke Bos Sony Creative Studio! Kami bantu olah footage HP kamu jadi video jualan berkelas. Save post ini & DM 'EDIT' untuk konsultasi!",
-      "image_prompt": "Elegant mockup of a professional video editing timeline on a laptop next to a high-end smartphone with neon brand accents.",
-      "layout": "High-converting CTA layout with highlighted bookmark icon and clear direct message prompt."
+      "headline": "Mau Video Produkmu Terlihat Berkelas?",
+      "body": "Nggak ada waktu buat lighting & edit video sendiri? Biarkan Bos Sony Creative Studio yang poles video HP kamu jadi sekelas iklan TV. DM 'PRO' sekarang!",
+      "image_prompt": "Professional video editing workspace setup showing laptop displaying color grading timeline, sleek Bos Sony Creative Studio branding badge.",
+      "layout": "CTA slide with prominent headline, value proposition bullet, and direct message trigger."
     }
   ]
 }
