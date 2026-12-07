@@ -3,45 +3,45 @@
   "slides": [
     {
       "slide": 1,
-      "headline": "Video Produk HP-mu Kelihatan Murah?",
-      "body": "Masalahnya mungkin bukan di kameranya. Cek 3 kesalahan ini yang sering bikin calon pembeli auto-skip!",
-      "image_prompt": "Split contrast view of a smartphone filming a product: left side dull with harsh shadows, right side cinematic with soft glow lighting, sleek minimalist dark blue background.",
-      "layout": "Bold centered hook title with split-screen visual graphic."
+      "headline": "Video produk kamu sepi pembeli?",
+      "body": "HP mahal tidak menjamin hasil jualan meledak kalau kamu masih melakukan 3 kesalahan fatal ini!",
+      "image_prompt": "Split comparison visual showing a dim unattractive smartphone video frame on the left vs a sharp crisp cinematic product shot on the right, dark aesthetic background with subtle neon studio lighting",
+      "layout": "Centered bold hook typography with split-screen visual graphic below"
     },
     {
       "slide": 2,
-      "headline": "1. Lighting Asal-asalan",
-      "body": "Cahaya redup bikin detail produk hilang, sedangkan cahaya langsung bikin bayangan tajam. Produk bagus pun terlihat amatir kalau pencahayaannya mati.",
-      "image_prompt": "Diagram comparing harsh direct sun glare vs softbox light setup on a product photo shoot using a smartphone.",
-      "layout": "Top headline, visual lighting comparison graphic in middle, short advice on bottom."
+      "headline": "1. Lighting Asal-Asalan",
+      "body": "Hanya mengandalkan lampu kamar bikin produk terlihat kusam, warna tidak akurat, dan penuh bayangan mengganggu.",
+      "image_prompt": "Smartphone camera UI filming a product under harsh yellow overhead bedroom light showing flat details, with bad lighting warning icons",
+      "layout": "Before-and-After style layout with clear red highlight box for the mistake"
     },
     {
       "slide": 3,
-      "headline": "2. Cuma Menggunakan 1 Angle Flat",
-      "body": "Video 15 detik hanya dari satu sudut pandang itu membosankan. Penonton butuh melihat tekstur, detail kecil, dan tampilan nyata dari berbagai sisi.",
-      "image_prompt": "Iconography of 4 dynamic camera movement angles surrounding a 3D product model.",
-      "layout": "Left-aligned problem headline with grid visual showing different camera angles."
+      "headline": "2. Cuma Pakai Satu Angle Monoton",
+      "body": "Penonton bosan dalam 3 detik pertama kalau pengambilan gambar dari depan terus tanpa ada variasi visual.",
+      "image_prompt": "Single static camera icon pointing at a product box with a bored audience emotion graphic",
+      "layout": "Minimalist graphic with large headline, highlighted warning icon, and clean body text"
     },
     {
       "slide": 4,
-      "headline": "3. Audio Bising & Musik Gak Match",
-      "body": "70% impresi pertama ada pada rasa visual dan suara. Audio kresek-kresek atau musik yang tidak sesuai tone brand bikin trust pembeli hancur seketika.",
-      "image_prompt": "Audio waveform graphic transitioning from noisy red wave to clean smooth blue wave next to a smartphone screen.",
-      "layout": "Clean graphic UI showing audio waveform icon with high-contrast text overlay."
+      "headline": "3. Edit Berantakan & Transisi Lebay",
+      "body": "Efek berlebihan dan pacing yang salah justru membuat video produk kamu terlihat amatir dan 'murahan'.",
+      "image_prompt": "CapCut audio waveform timeline with chaotic chaotic motion graphics overlay and warning sign badge",
+      "layout": "App interface style mockup showing timeline editing clutter with explanatory callout text"
     },
     {
       "slide": 5,
-      "headline": "Gunakan Pola 4-Shot Sederhana Ini",
-      "body": "1. Establishing Shot (Suasana)\n2. Medium Shot (Bentuk Produk)\n3. Close-Up Shot (Detail/Tekstur)\n4. Action Shot (Cara Penggunaan)",
-      "image_prompt": "A clean 4-panel storyboard grid illustrating establishing, medium, detail, and action shots of a product video shoot.",
-      "layout": "4-box step-by-step storyboard layout with numbered text."
+      "headline": "Gunakan Pola 4 Shot Sederhana Ini",
+      "body": " Shot 1: Close-Up detail produk\n Shot 2: Produk saat digunakan\n Shot 3: Hasil/Manfaat produk\n Shot 4: Call to Action",
+      "image_prompt": "Clean 4-frame storyboard flowchart showing step 1 to step 4 sequence icons with slick neon arrows",
+      "layout": "4-grid step-by-step infographic layout with modern icon bullet points"
     },
     {
       "slide": 6,
-      "headline": "Mau Video Produkmu Terlihat Berkelas?",
-      "body": "Nggak ada waktu buat lighting & edit video sendiri? Biarkan Bos Sony Creative Studio yang poles video HP kamu jadi sekelas iklan TV. DM 'PRO' sekarang!",
-      "image_prompt": "Professional video editing workspace setup showing laptop displaying color grading timeline, sleek Bos Sony Creative Studio branding badge.",
-      "layout": "CTA slide with prominent headline, value proposition bullet, and direct message trigger."
+      "headline": "Ingin Video Produk HP Terlihat KELAS ATAS?",
+      "body": "Simpan postingan ini untuk praktik nanti, atau DM 'EDIT' untuk konsultasi jasa video editing profesional bersama Bos Sony Creative Studio!",
+      "image_prompt": "Professional video editor dashboard screen displaying sleek color grading tools, crisp branding badge of Bos Sony Creative Studio",
+      "layout": "High-converting end slide layout with prominent CTA button design and brand badge"
     }
   ]
 }
